@@ -16,7 +16,7 @@ The HomeCrew project is deployed and accessible through the following links:
 - Phone No.: `9836182728`
 - Password: `123456`
 
-### Demo Customer login
+### Demo Technician login
 - Phone No.: `8001003004`
 - Password: `123456`
 
