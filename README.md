@@ -8,6 +8,17 @@ The HomeCrew project is deployed and accessible through the following links:
 
 3. Backend API: https://homecrew-backend-qkf4.onrender.com/
 
+### Demo Admin login
+- Email: `genxproject8@gmail.com`
+- Password: `admin123`
+
+### Demo Customer login
+- Phone No.: `9836182728`
+- Password: `123456`
+
+### Demo Customer login
+- Phone No.: `8001003004`
+- Password: `123456`
 
 Customers request services, technicians/contractors register with documents, the admin verifies
 them and assigns them to requests, and customers track the status.
@@ -53,11 +64,7 @@ npm install
 npm run dev       # http://localhost:5174
 ```
 
-### Admin login
-- Email: `genxproject8@gmail.com`
-- Password: `admin123`
 
-(change in `backend/.env` *before* running `npm run seed`)
 
 ### Try the full flow
 1. Frontend -> **Join as Pro** -> register a technician with an ID file + certificate.
